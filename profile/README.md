@@ -73,7 +73,9 @@ Custom 3D assets and environment art for game projects, with scope, deliverables
 
 ## 04 / Connect
 
-Have a game concept, asset request, or collaboration in mind? Visit the **[NoteX Studios website](https://www.notexstudios.in/)**.
+Have a game concept, asset request, or collaboration in mind? Visit the **[NoteX Studios website](https://www.notexstudios.in/)** or reach out at [support.notex.studios@gmail.com](mailto:support.notex.studios@gmail.com).
+
+[YouTube](https://www.youtube.com/@notexstudios) · [Instagram](https://www.instagram.com/notex.studios.games/) · [LinkedIn](https://www.linkedin.com/company/notex-studios/)
 
 For repository-related contributions, see our [contribution guidance](https://github.com/NoteX-Studios/.github/blob/main/CONTRIBUTING.md) and [community standards](https://github.com/NoteX-Studios/.github/blob/main/CODE_OF_CONDUCT.md).
 
