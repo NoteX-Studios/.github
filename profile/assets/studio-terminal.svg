@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="NOTEX STUDIOS — WE BUILD WORLDS.">
+<title>NOTEX STUDIOS</title><desc>WE BUILD WORLDS.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#131820"/><stop offset="1" stop-color="#07090d"/></linearGradient><linearGradient id="line"><stop stop-color="#c9f2ba"/><stop offset="1" stop-color="#c9f2ba" stop-opacity="0"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#c9f2ba" stroke-opacity=".07"/></pattern><radialGradient id="halo"><stop stop-color="#c9f2ba" stop-opacity=".18"/><stop offset="1" stop-color="#c9f2ba" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="998" height="298" rx="16" fill="url(#bg)" stroke="#c9f2ba" stroke-opacity=".34"/>
+<rect x="2" y="2" width="996" height="296" rx="15" fill="url(#grid)"/>
+<ellipse cx="843" cy="141" rx="240" ry="138" fill="url(#halo)"/>
+<path d="M30 46V28H48 M952 28h18v18 M30 254v18h18 M952 272h18v-18" stroke="#c9f2ba" stroke-width="2" fill="none"/>
+<g font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="2" fill="#c9f2ba"><text x="54" y="49">NOTEX / STUDIO NETWORK</text><text x="946" y="49" text-anchor="end"># 001   /   ONLINE</text></g>
+<path d="M54 68H946" stroke="#ffffff" stroke-opacity=".12"/><path d="M54 68H275" stroke="url(#line)" stroke-width="2"/>
+<text x="50" y="149" font-size="65" font-weight="900" font-family="Arial, Helvetica, sans-serif" letter-spacing="-2" fill="#f4f0e8">NOTEX STUDIOS</text>
+<text x="55" y="188" font-size="19" font-family="Consolas, Menlo, monospace" fill="#c9f2ba" letter-spacing=".3">WE BUILD WORLDS.</text>
+<text x="55" y="222" font-size="14" font-family="Consolas, Menlo, monospace" fill="#a9aeb4">Independent game development  /  Delhi NCR, India</text>
+<g transform="translate(820 142)" fill="none" stroke="#c9f2ba"><circle r="62" stroke-opacity=".2"/><circle r="48" stroke-opacity=".4" stroke-dasharray="2 8"/><path d="M-38 0H38M0-38V38" stroke-opacity=".35"/><path d="M-26-26L26 26M26-26L-26 26" stroke-width="4" stroke-opacity=".9"/><circle r="6" fill="#c9f2ba" stroke="none"><animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/></circle></g>
+<path d="M54 247H946" stroke="#ffffff" stroke-opacity=".12"/>
+<g font-family="Consolas, Menlo, monospace" font-size="12" fill="#929ba6"><text x="54" y="269">WE SAY IT. WE MEAN IT.</text><text x="946" y="269" text-anchor="end">GAMES • ART • SYSTEMS</text></g>
+</svg>
